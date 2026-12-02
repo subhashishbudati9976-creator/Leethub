@@ -4,9 +4,9 @@ class Solution {
         int max=0;
         for(int i=0;i<nums.length;i++){
             if(nums[i]==1){
-                count++;
+                count+=1;
                 max=Math.max(max,count);
-            }else if (nums[i]==0){
+            }else{
                 count =0;
                 max=Math.max(max,count);
             }
