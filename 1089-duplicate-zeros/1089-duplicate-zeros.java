@@ -1,5 +1,6 @@
 class Solution {
     public void duplicateZeros(int[] arr) {
+        //Approach1: Where there is zero shift all elements to the right and place a zero at I+1 with fixed length
         int n=arr.length;
         for(int i=0;i<n;i++){
             if(arr[i]==0 && i+1<n){
