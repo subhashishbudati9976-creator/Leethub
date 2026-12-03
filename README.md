@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0001-two-sum) |
 | [0485-max-consecutive-ones](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0485-max-consecutive-ones) |
+| [0977-squares-of-a-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
 |  |
@@ -35,4 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0003-longest-substring-without-repeating-characters) |
+## Two Pointers
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0977-squares-of-a-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
