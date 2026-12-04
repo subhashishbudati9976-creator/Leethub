@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0001-two-sum) |
+| [0088-merge-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0088-merge-sorted-array) |
 | [0485-max-consecutive-ones](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/1089-duplicate-zeros) |
@@ -41,11 +42,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/1089-duplicate-zeros) |
 | [3884-first-matching-character-from-both-ends](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
