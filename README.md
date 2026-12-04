@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/1089-duplicate-zeros) |
+| [3884-first-matching-character-from-both-ends](https://github.com/subhashishbudati9976-creator/Leethub/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
